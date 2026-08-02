@@ -1,4 +1,4 @@
-local Rayfield = loadstring(game:HttpGet('https://sirius.menu/rayfield'))()
+local Rayfield = oadstring(game:HttpGet('https://sirius.menu/rayfield'))()
 
 -- SERVICES
 local Players = game:GetService("Players")
