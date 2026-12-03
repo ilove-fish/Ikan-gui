@@ -402,6 +402,17 @@ end
 })
 
 SomethingTab:CreateButton({
+Name = "Invis Platform Tp",
+Callback = function()
+
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/invis-platform-tp/refs/heads/main/invisplatformtp"
+))()
+
+end
+})
+
+SomethingTab:CreateButton({
 Name = "Backdoor Thing",
 Callback = function()
 
