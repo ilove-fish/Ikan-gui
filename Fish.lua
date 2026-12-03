@@ -10,9 +10,9 @@ local lp = Players.LocalPlayer
 
 -- WINDOW
 local Window = Rayfield:CreateWindow({
-    Name = "Ikan GUI Gen 9",
-    LoadingTitle = "Ikan GUI",
-    LoadingSubtitle = "by Ilovefish",
+    Name = "Ikan GUI Gen 11",
+    LoadingTitle = "Ikan Gui",
+    LoadingSubtitle = "by FishNamedKay",
     ConfigurationSaving = {Enabled = false}
 })
 
