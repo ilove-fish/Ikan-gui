@@ -318,15 +318,73 @@ end
 })
 
 --npc hitbox
-MainTab:CreateToggle({
-Name = "Humanoid.root.part hitbox",
-Callback = function()
+--TOGGLE
+local npcHitboxData = {}
+local npcHitboxConnection = nil
 
-loadstring(game:HttpGet(
-"https://raw.githubusercontent.com/ilove-fish/inf-reach-npc-hitbox/refs/heads/main/npcorsumshi"
-))()
+local function applyHitbox(obj)
+    if not obj:IsA("Model") then return end
+    if Players:GetPlayerFromCharacter(obj) then return end
 
+    local humanoid = obj:FindFirstChildOfClass("Humanoid")
+    local root = obj:FindFirstChild("HumanoidRootPart")
+
+    if humanoid and root and not npcHitboxData[root] then
+        npcHitboxData[root] = {
+            Size = root.Size,
+            Transparency = root.Transparency,
+            CanCollide = root.CanCollide
+        }
+
+        root.Size = Vector3.new(10000, 10000, 10000)
+        root.Transparency = 0.7
+        root.CanCollide = false
+    end
 end
+
+local function enableNPC()
+    for _, obj in ipairs(workspace:GetDescendants()) do
+        if obj:IsA("Model") then
+            applyHitbox(obj)
+        end
+    end
+
+    npcHitboxConnection = workspace.DescendantAdded:Connect(function(obj)
+        if obj:IsA("Model") then
+            task.wait(0.2)
+            applyHitbox(obj)
+        end
+    end)
+end
+
+local function disableNPC()
+    if npcHitboxConnection then
+        npcHitboxConnection:Disconnect()
+        npcHitboxConnection = nil
+    end
+
+    for part, original in pairs(npcHitboxData) do
+        if part and part.Parent then
+            part.Size = original.Size
+            part.Transparency = original.Transparency
+            part.CanCollide = original.CanCollide
+        end
+    end
+
+    table.clear(npcHitboxData)
+end
+
+MainTab:CreateToggle({
+    Name = "Humanoid.root.part hitbox",
+    CurrentValue = false,
+    Flag = "NPCHitbox",
+    Callback = function(Value)
+        if Value then
+            enableNPC()
+        else
+            disableNPC()
+        end
+    end
 })
 -------------------------------------------------
 -- SOMETHING TAB
