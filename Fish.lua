@@ -318,7 +318,7 @@ end
 })
 
 --npc hitbox
-MainTab:CreateButton({
+MainTab:CreateToggle({
 Name = "Humanoid.root.part hitbox",
 Callback = function()
 
