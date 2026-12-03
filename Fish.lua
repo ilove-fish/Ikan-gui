@@ -310,7 +310,21 @@ MainTab:CreateButton({
 Name = "Auto Interact Nearest(stack)",
 Callback = function()
 
-loadstring(game:HttpGet("https://gist.githubusercontent.com/ilove-fish/2237d2d589a986ebc6f6db0d85f0fcc4/raw/a624e5ef3fdabd34a7b99bc29d05c0c7df3c5a76/Auto%2520Interact"))()
+loadstring(game:HttpGet(
+"https://gist.githubusercontent.com/ilove-fish/2237d2d589a986ebc6f6db0d85f0fcc4/raw/a624e5ef3fdabd34a7b99bc29d05c0c7df3c5a76/Auto%2520Interact"
+))()
+
+end
+})
+
+--npc hitbox
+MainTab:CreateButton({
+Name = "Humanoid.root.part hitbox",
+Callback = function()
+
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/inf-reach-npc-hitbox/refs/heads/main/npcorsumshi"
+))()
 
 end
 })
