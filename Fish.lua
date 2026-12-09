@@ -473,6 +473,7 @@ FakeBuyTab:CreateButton({
 local RandomTab = Window:CreateTab("Random", 4483362458)
 
 --chessblox
+
 RandomTab:CreateButton({
 Name = "ChessBlox",
 Callback = function()
@@ -483,13 +484,14 @@ loadstring(game:HttpGet(
 
 end
 })
+
 -------------------------------------------------
 -- NOTIFY
 -------------------------------------------------
 
 Rayfield:Notify({
 Title = "Ikan GUI",
-Content = "Gen 9 Loaded Successfully",
+Content = "Gen 11 Loaded Successfully",
 Duration = 5
 })
 
