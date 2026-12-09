@@ -472,26 +472,16 @@ FakeBuyTab:CreateButton({
 -- random tab
 local RandomTab = Window:CreateTab("Random", 4483362458)
 
+--chessblox
 RandomTab:CreateButton({
-    Name = "FishHelper (Chess)",
-    Callback = function()
-        local url = "https://raw.githubusercontent.com/ilove-fish/fishhelper/refs/heads/main/chessblox"
+Name = "ChessBlox",
+Callback = function()
 
-        local ok, src = pcall(function() return game:HttpGet(url) end)
-        if not ok then
-            return Rayfield:Notify({Title = "HttpGet gagal", Content = tostring(src), Duration = 8})
-        end
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/fishhelper/refs/heads/main/chessblox"
+))()
 
-        local fn, err = loadstring(src)
-        if not fn then
-            return Rayfield:Notify({Title = "Syntax error", Content = tostring(err), Duration = 8})
-        end
-
-        local ok2, err2 = pcall(fn)
-        if not ok2 then
-            Rayfield:Notify({Title = "Runtime error", Content = tostring(err2), Duration = 8})
-        end
-    end,
+end
 })
 -------------------------------------------------
 -- NOTIFY
