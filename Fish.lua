@@ -450,7 +450,7 @@ end
 end
 })
 
--- Tab baru
+-- fake buy tab
 local FakeBuyTab = Window:CreateTab("FakeBuy", 4483362458) -- bisa ganti icon ID
 
 -- Tombol PC
@@ -467,6 +467,21 @@ FakeBuyTab:CreateButton({
    Callback = function()
       loadstring(game:HttpGet("https://pastefy.app/yVlxzwk8/raw"))()
    end,
+})
+
+-- random tab
+local RandomTab = Window:CreateTab("Random", 4483362458)
+
+--chessblox
+RandomTab:CreateButton({
+Name = "ChessBlox",
+Callback = function()
+
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/fishhelper/refs/heads/main/chessblox"
+))()
+
+end
 })
 -------------------------------------------------
 -- NOTIFY
