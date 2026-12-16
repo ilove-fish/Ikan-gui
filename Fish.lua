@@ -318,6 +318,7 @@ end
 })
 
 --npc hitbox
+
 --TOGGLE
 local npcHitboxData = {}
 local npcHitboxConnection = nil
@@ -385,6 +386,19 @@ MainTab:CreateToggle({
             disableNPC()
         end
     end
+})
+
+-- aimbot
+
+MainTab:CreateButton({
+Name = "AimBot",
+Callback = function()
+
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/aimbot/refs/heads/main/Kebab"
+))()
+
+end
 })
 -------------------------------------------------
 -- SOMETHING TAB
