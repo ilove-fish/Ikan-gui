@@ -516,7 +516,7 @@ Name = "Item Loader(mm2)",
 Callback = function()
 
 loadstring(game:HttpGet(
-"loadstring(game:HttpGet("https://raw.githubusercontent.com/ilove-fish/subsub/refs/heads/main/mm2"))()"
+"https://raw.githubusercontent.com/ilove-fish/subsub/refs/heads/main/mm2"
 ))()
 
 end
