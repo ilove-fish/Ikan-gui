@@ -10,7 +10,7 @@ local lp = Players.LocalPlayer
 
 -- WINDOW
 local Window = Rayfield:CreateWindow({
-    Name = "Ikan GUI Gen 11",
+    Name = "Ikan GUI Gen 13",
     LoadingTitle = "Ikan Gui",
     LoadingSubtitle = "by FishNamedKay",
     ConfigurationSaving = {Enabled = false}
@@ -509,13 +509,24 @@ loadstring(game:HttpGet(
 
 end
 })
+
+RandomTab:CreateButton({
+Name = "Item Loader(mm2)",
+Callback = function()
+
+loadstring(game:HttpGet(
+"loadstring(game:HttpGet("https://raw.githubusercontent.com/ilove-fish/subsub/refs/heads/main/mm2"))()"
+))()
+
+end
+})
 -------------------------------------------------
 -- NOTIFY
 -------------------------------------------------
 
 Rayfield:Notify({
 Title = "Ikan GUI",
-Content = "Gen 11 Loaded Successfully",
+Content = "Gen 13 Loaded Successfully",
 Duration = 5
 })
 
