@@ -497,6 +497,18 @@ loadstring(game:HttpGet(
 
 end
 })
+
+-- mm2
+RandomTab:CreateButton({
+Name = "Murder Mystery 2",
+Callback = function()
+
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/mm2/refs/heads/main/curry"
+))()
+
+end
+})
 -------------------------------------------------
 -- NOTIFY
 -------------------------------------------------
