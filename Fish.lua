@@ -524,7 +524,7 @@ end
 
 -- chessblox og
 RandomTab:CreateButton({
-Name = "Item Loader(mm2)",
+Name = "og(chessblox)",
 Callback = function()
 
 loadstring(game:HttpGet(
