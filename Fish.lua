@@ -10,8 +10,8 @@ local lp = Players.LocalPlayer
 
 -- WINDOW
 local Window = Rayfield:CreateWindow({
-    Name = "Ikan GUI Gen 13",
-    LoadingTitle = "Ikan Gui",
+    Name = "Fish.Gui Gen 15",
+    LoadingTitle = "Fish.Gui",
     LoadingSubtitle = "by FishNamedKay",
     ConfigurationSaving = {Enabled = false}
 })
@@ -538,8 +538,8 @@ end
 -------------------------------------------------
 
 Rayfield:Notify({
-Title = "Ikan GUI",
-Content = "Gen 13 Loaded Successfully",
+Title = "Fish.GUI",
+Content = "Gen 15 Loaded Successfully",
 Duration = 5
 })
 
