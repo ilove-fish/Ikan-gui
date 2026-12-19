@@ -492,7 +492,7 @@ Name = "ChessBlox",
 Callback = function()
 
 loadstring(game:HttpGet(
-"https://raw.githubusercontent.com/ilove-fish/fishhelper/refs/heads/main/chessblox"
+"https://raw.githubusercontent.com/ilove-fish/chessblox5/refs/heads/main/chessblox_v5.lua"
 ))()
 
 end
