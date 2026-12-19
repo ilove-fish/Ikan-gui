@@ -521,6 +521,18 @@ loadstring(game:HttpGet(
 
 end
 })
+
+-- chessblox og
+RandomTab:CreateButton({
+Name = "Item Loader(mm2)",
+Callback = function()
+
+loadstring(game:HttpGet(
+"https://raw.githubusercontent.com/ilove-fish/whoever.name.jordan.is.femboy/refs/heads/main/chessblox"
+))()
+
+end
+})
 -------------------------------------------------
 -- NOTIFY
 -------------------------------------------------
